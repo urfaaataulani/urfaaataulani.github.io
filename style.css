@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+   background-color: aqua;
+    margin: 30px;
+}
+
+h1 {
+    color: blue;
+}
+
+h2 {
+    color: brown;
+}
+
+p {
+    font-size: 18px;
+    color: blueviolet;
+}
+
+.highlight {
+    background-color: aqua;
+    padding: 10px;
+}
+
+img {
+    border-radius: 50%;
+}
